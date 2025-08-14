@@ -1,0 +1,14 @@
+:root{
+  --brand: #0d6efd;
+  --bg: #f7fafc;
+}
+body{ background: var(--bg); }
+.box-demo{
+  background: #fff;
+  border: 4px dashed var(--brand);
+  padding: 16px;
+  margin: 16px 0;
+  border-radius: 1rem;
+}
+.card{ border-radius: 1rem; }
+.card .card-body{ padding: 1.25rem; }
